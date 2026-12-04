@@ -3992,22 +3992,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react-window-infinite-loader@npm:^1.0.9":
-  version: 1.0.9
-  resolution: "@types/react-window-infinite-loader@npm:1.0.9"
+"@types/react-window-infinite-loader@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "@types/react-window-infinite-loader@npm:2.0.0"
   dependencies:
-    "@types/react": "npm:*"
-    "@types/react-window": "npm:*"
-  checksum: 10c0/d4f0b1c36cbca7d01c50740c942275f3e6dadb13b0aa563c266e8ecdfbaa338fdb623cc59635fcbb7e37938dc295cb6d2949e9f9aff6098faf2089d2e3752da6
-  languageName: node
-  linkType: hard
-
-"@types/react-window@npm:*":
-  version: 1.8.8
-  resolution: "@types/react-window@npm:1.8.8"
-  dependencies:
-    "@types/react": "npm:*"
-  checksum: 10c0/2170a3957752603e8b994840c5d31b72ddf94c427c0f42b0175b343cc54f50fe66161d8871e11786ec7a59906bd33861945579a3a8f745455a3744268ec1069f
+    react-window-infinite-loader: "npm:*"
+  checksum: 10c0/f0c8b4c9bbb7b2d8a47de0eea170cb58538041e601278d8bbc4f9021dcca3ddf2204909c52cbd2af728b09357c8a98222069f14a56b4efdea1d47fbd24dbb028
   languageName: node
   linkType: hard
 
@@ -15489,13 +15479,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-window-infinite-loader@npm:^1.0.9":
-  version: 1.0.10
-  resolution: "react-window-infinite-loader@npm:1.0.10"
+"react-window-infinite-loader@npm:*, react-window-infinite-loader@npm:^2.0.2":
+  version: 2.0.2
+  resolution: "react-window-infinite-loader@npm:2.0.2"
   peerDependencies:
-    react: ^15.3.0 || ^16.0.0-alpha || ^17.0.0 || ^18.0.0 || ^19.0.0
-    react-dom: ^15.3.0 || ^16.0.0-alpha || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/26283f0c4ac347d355948d54fba8629935563560f4d114ee701555a7d6251f80271edbcfa994bcc16f15f56637141c503963662f5cdbe51fad946793d2645a76
+    react: ^18.0.0 || ^19.0.0
+    react-dom: ^18.0.0 || ^19.0.0
+  checksum: 10c0/67da236c5dae4cb66011782abe7742be74dcf97c67dd4228fc3d0e645baa988ffd7a346413b6a85ed6fc52e00640b91f3053ad7f0d99ff0fb1f296b36a0779fe
   languageName: node
   linkType: hard
 
@@ -18711,7 +18701,7 @@ __metadata:
     "@types/react-redux": "npm:^7.1.33"
     "@types/react-virtualized": "npm:^9.21.30"
     "@types/react-window": "npm:^2.0.0"
-    "@types/react-window-infinite-loader": "npm:^1.0.9"
+    "@types/react-window-infinite-loader": "npm:^2.0.0"
     "@types/recharts": "npm:^1.8.29"
     "@types/superagent": "npm:^4.1.24"
     "@types/webpack-env": "npm:^1.18.5"
@@ -18743,7 +18733,7 @@ __metadata:
     react-use-websocket: "npm:^4.8.1"
     react-virtualized: "npm:^9.22.5"
     react-window: "npm:^2.2.0"
-    react-window-infinite-loader: "npm:^1.0.9"
+    react-window-infinite-loader: "npm:^2.0.2"
     recharts: "npm:^2.12.7"
     styled-components: "npm:5.3.11"
     superagent: "npm:^9.0.2"
