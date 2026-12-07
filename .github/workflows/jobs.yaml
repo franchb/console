@@ -79,7 +79,7 @@ jobs:
           node-version: ${{ env.NVMRC }}
           cache: "yarn"
           cache-dependency-path: web-app/yarn.lock
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: assets-cache
         name: Assets Cache
         with:
@@ -161,13 +161,13 @@ jobs:
         with:
           go-version: ${{ matrix.go-version }}
         id: go
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache
         with:
           path: |
             ./console
           key: ${{ runner.os }}-binary-${{ github.run_id }}
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: assets-cache
         name: Assets Cache
         with:
@@ -208,7 +208,7 @@ jobs:
         run: |
           yarn add minio
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache
         with:
           path: |
@@ -262,7 +262,7 @@ jobs:
         run: |
           yarn add minio
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache
         with:
           path: |
@@ -314,7 +314,7 @@ jobs:
         continue-on-error: false
         run: |
           yarn add minio
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache
         with:
           path: |
@@ -366,7 +366,7 @@ jobs:
         continue-on-error: false
         run: |
           yarn add minio
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache
         with:
           path: |
@@ -418,7 +418,7 @@ jobs:
         continue-on-error: false
         run: |
           yarn add minio
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache
         with:
           path: |
@@ -466,7 +466,7 @@ jobs:
         continue-on-error: false
         run: |
           yarn add minio
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache
         with:
           path: |
@@ -514,7 +514,7 @@ jobs:
         continue-on-error: false
         run: |
           yarn add minio
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache
         with:
           path: |
@@ -562,7 +562,7 @@ jobs:
         continue-on-error: false
         run: |
           yarn add minio
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache
         with:
           path: |
@@ -609,7 +609,7 @@ jobs:
         continue-on-error: false
         run: |
           yarn add minio
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache
         with:
           path: |
@@ -657,7 +657,7 @@ jobs:
         continue-on-error: false
         run: |
           yarn add minio
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache
         with:
           path: |
@@ -708,7 +708,7 @@ jobs:
         continue-on-error: false
         run: |
           yarn add minio
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache
         with:
           path: |
@@ -762,7 +762,7 @@ jobs:
         run: |
           make test-pkg
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: coverage-cache-pkg
         name: Coverage Cache Pkg
         with:
@@ -797,7 +797,7 @@ jobs:
         run: |
           make test
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: coverage-cache-api
         name: Coverage Cache API
         with:
@@ -837,7 +837,7 @@ jobs:
             git remote add alt $ALTREPO
             (git fetch alt && git checkout "alt/$GH_BRANCH") || echo "$ALTREPO ($GH_BRANCH) not available, so keeping default repository/branch"
           fi
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: minio-latest-cache
         name: MinIO Latest Cache
         with:
@@ -876,7 +876,7 @@ jobs:
           echo "Create the folder to put the all.out file"
           make test-integration MINIO_VERSION=$MINIO_VERSION;
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: coverage-cache
         name: Coverage Cache
         with:
@@ -940,7 +940,7 @@ jobs:
             git remote add alt $ALTREPO
             (git fetch alt && git checkout "alt/$GH_BRANCH") || echo "$ALTREPO ($GH_BRANCH) not available, so keeping default repository/branch"
           fi
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: minio-latest-cache
         name: MinIO Latest Cache
         with:
@@ -967,7 +967,7 @@ jobs:
           echo $MINIO_VERSION;
 
           make test-replication MINIO_VERSION=$MINIO_VERSION;
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: coverage-cache-replication
         name: Coverage Cache Replication
         with:
@@ -1028,7 +1028,7 @@ jobs:
 
           git checkout "${{ github.head_ref || github.ref_name }}" || echo "Okay, we'll stay on the master branch"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: minio-latest-cache
         name: MinIO Latest Cache
         with:
@@ -1060,7 +1060,7 @@ jobs:
           echo $MINIO_VERSION;
 
           make test-sso-integration MINIO_VERSION=$MINIO_VERSION;
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: coverage-cache-sso
         name: Coverage Cache SSO
         with:
@@ -1094,7 +1094,7 @@ jobs:
           repository: wadey/gocovmerge
           path: gocovmerge
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: coverage-cache
         name: Coverage Cache
         with:
@@ -1102,7 +1102,7 @@ jobs:
             ./integration/coverage/
           key: ${{ runner.os }}-coverage-2-${{ github.run_id }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: coverage-cache-sso
         name: Coverage Cache SSO
         with:
@@ -1110,7 +1110,7 @@ jobs:
             ./sso-integration/coverage/
           key: ${{ runner.os }}-sso-coverage-2-${{ github.run_id }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: coverage-cache-replication
         name: Coverage Cache Replication
         with:
@@ -1118,7 +1118,7 @@ jobs:
             ./replication/coverage/
           key: ${{ runner.os }}-replication-coverage-2-${{ github.run_id }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: coverage-cache-api
         name: Coverage Cache API
         with:
@@ -1126,7 +1126,7 @@ jobs:
             ./api/coverage/
           key: ${{ runner.os }}-coverage-api-2-${{ github.run_id }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: coverage-cache-pkg
         name: Coverage Cache Pkg
         with:
@@ -1238,7 +1238,7 @@ jobs:
           node-version: ${{ env.NVMRC }}
           cache: "yarn"
           cache-dependency-path: web-app/yarn.lock
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: assets-cache-istanbul-coverage
         name: Assets Cache Istanbul Coverage
         with:
@@ -1276,13 +1276,13 @@ jobs:
         with:
           go-version: ${{ matrix.go-version }}
         id: go
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache Istanbul Coverage
         with:
           path: |
             ./console
           key: ${{ runner.os }}-binary-istanbul-coverage-${{ github.run_id }}
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: assets-cache-istanbul-coverage
         name: Assets Cache Istanbul Coverage
         with:
@@ -1460,7 +1460,7 @@ jobs:
       - name: Install Playwright Browsers
         run: npx playwright install --with-deps
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         name: Console Binary Cache Istanbul Coverage
         with:
           path: |
